@@ -1,0 +1,189 @@
+*{
+    margin : 0 ; 
+    padding: 0 ; 
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color: rgb(0, 0, 0);
+  
+}
+
+.hero {
+    
+    width: 100%;
+    height: 100%;
+   background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url("main.jpg");
+   background-repeat: no-repeat;
+   position: relative;
+   
+}
+
+.text{
+    
+    position: absolute;
+    left: 50px;
+    bottom: 50px;
+    
+
+    
+}
+
+.text h3 {
+    color: rgb(211, 179, 179);
+}
+
+.text h1 s {
+   color: red; 
+   
+}
+.text h1 {
+    margin-top: 10px;
+    text-shadow: 2px 2px 5px rgb(85, 2, 85);
+}
+.text h2 {
+    color: red;
+    text-shadow: 2px 2px 5px rgb(85, 2, 85);
+}
+
+
+
+
+.intro {
+    height: 300px;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+
+.intro .img {
+    width: 50%;
+    
+}
+
+.intro .summary{
+    width: 50%;
+    padding: 5px; 
+    font-size: 1.5em;
+    color : rgb(132, 105, 175); 
+    font-size: 1em;
+    text-align:justify;
+}
+
+
+.intro .img img {
+    width: 100%;
+    height: 100%;
+}
+
+.label{
+    color: rgb(211, 179, 179);
+    padding: 15px; 
+    margin-bottom: 20px;
+}
+
+.video {
+    height: 300px;
+    background-color: white;
+}
+
+iframe {
+    width: 100%;
+    height: 300px;
+}
+
+
+.casting {
+    height: 300px;
+}
+
+.casts img{
+    width: 100px;
+    height: 130px;
+}
+
+.casts {
+    display: flex;
+    width: max-content;
+    overflow: hidden;
+    gap:10px; 
+    animation : scroll 25s linear infinite
+   
+}
+
+.casts figure {
+    background-color: rgb(95, 62, 62);
+    padding: 7px;
+
+}
+
+figcaption{
+    color : white ; 
+}
+
+
+@keyframes scroll {
+    from {
+        transform : translate(0); 
+    }
+    to{
+        transform: translate(-50%);
+    }
+}
+
+
+@media screen and (min-width : 530px){
+    .hero{
+        background-size: cover;
+        background-position: center;
+    }
+
+
+    .text {
+        right: 30px;
+        bottom: 40px;
+       font-size: 2em;
+    }
+
+   
+    
+
+    .intro{
+        height: 400px;
+        gap:20px; 
+        padding: 20px;
+
+    }
+
+    
+
+    .intro .summary {
+        font-size: 2em;
+        
+    }
+
+    .intro .img img{
+        height: 400px;
+    }
+
+    iframe {
+        height: 500px;
+    }
+
+    .video {
+        height: 500px;
+    }
+
+    .casts {
+        animation : none ; 
+        width: 100%;
+        justify-content: space-evenly;
+    }
+}
